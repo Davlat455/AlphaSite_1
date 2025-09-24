@@ -1,0 +1,201 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Hero</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fff;
+      color: #222;
+    }header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.hero-left, .hero-right {
+  flex: 1 1 300px;
+  padding: 20px;
+}
+
+.hero-left img, .hero-right img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.5s;
+}
+
+.hero-left img:hover, .hero-right img:hover {
+  transform: scale(1.05);
+}
+
+.hero-center {
+  flex: 2 1 400px;
+  padding: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.hero-center h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero-center h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.btn-blue {
+  background: #007bff;
+  color: #fff;
+}
+
+.btn-blue:hover {
+  background: #0056b3;
+  transform: translateY(-3px);
+}
+
+.btn-dark {
+  background: #111;
+  color: #fff;
+}
+
+.btn-dark:hover {
+  background: #333;
+  transform: translateY(-3px);
+}
+
+.features-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 30px;
+}
+
+.features-line span::before {
+  content: "✔ ";
+  color: green;
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 30px auto;
+  padding: 10px 20px;
+  background: #ff4d4d;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #e60000;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .hero-center h1 {
+    font-size: 1.8rem;
+  }
+  .hero-center h2 {
+    font-size: 1.2rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Alpha</div>
+    <nav>
+      <a href="#">Demos</a>
+      <a href="#">Features</a>
+      <a href="#">Templates</a>
+      <a href="#">Elements</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Blog</a>
+      <a href="#">Shop</a>
+    </nav>
+  </header>  <section class="hero">
+    <div class="hero-left">
+      <img src="https://via.placeholder.com/250x200.png?text=Preview+1" alt="Preview Left">
+      <img src="https://via.placeholder.com/250x200.png?text=Preview+2" alt="Preview Left 2" style="margin-top:15px;">
+    </div><div class="hero-center">
+  <h2>Create Powerful Websites by davlat <span style="color:#007bff;">Beautifully.</span></h2>
+  <h1>SPA</h1>
+  <p>The Best Selling Multi-Purpose & Powerful Bootstrap 5.x based Template with <b>1400+ Demo Layouts</b> & <b>2000+ UI Features</b>.</p>
+  <div class="hero-buttons">
+    <a href="#" class="btn-blue">View Demos</a>
+    <a href="#" class="btn-dark">Start Creating</a>
+  </div>
+  <div class="features-line">
+    <span>Ready to Use</span>
+    <span>#1 Template of all Time</span>
+    <span>2900+ 5-Star Reviews</span>
+    <span>9+ Years of Development</span>
+    <span>Lifetime Free Updates</span>
+  </div>
+</div>
+
+<div class="hero-right">
+  <img src="https://via.placeholder.com/250x200.png?text=Preview+3" alt="Preview Right">
+  <img src="https://via.placeholder.com/250x200.png?text=Preview+4" alt="Preview Right 2" style="margin-top:15px;">
+</div>
+
+</section>  <div style="text-align:center;">
+    <a href="index.html" class="back-btn">⬅ Back</a>
+  </div>  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Canvas Hero loaded successfully.");
+    });
+  </script></body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soledad Hero</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.6;
+    }header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff4d4d;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff4d4d;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.hero-text {
+  flex: 1 1 400px;
+  max-width: 600px;
+  padding: 20px;
+  animation: fadeInLeft 1s ease;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  margin-bottom: 10px;
+}
+
+.hero-image {
+  flex: 1 1 400px;
+  max-width: 600px;
+  padding: 20px;
+  text-align: center;
+  animation: fadeInRight 1s ease;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.feature {
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.feature h3 {
+  margin: 10px 0;
+  color: #ff4d4d;
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 20px;
+  background: #ff4d4d;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #e60000;
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 1.5rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Soledad</div>
+    <nav>
+      <a href="#">Demos</a>
+      <a href="#">Features</a>
+      <a href="#">Docs</a>
+      <a href="#">Tutorials</a>
+      <a href="#">Support</a>
+      <a href="#">Buy</a>
+    </nav>
+  </header>  <section class="hero">
+    <div class="hero-text">
+      <h1>#1 Best-Selling Blog, News & Magazine Theme of This Year</h1>
+      <p>The Biggest Theme Ever for Blog/News/Magazine/Business</p>
+      <p>No Coding Knowledge Required To Customize Everything</p>
+      <p>Perfect WordPress Theme for Any Website</p>
+    </div>
+    <div class="hero-image">
+      <img src="https://via.placeholder.com/500x300.png?text=Theme+Preview" alt="Theme Preview">
+    </div>
+  </section>  <section class="features">
+    <div class="feature">
+      <h3>40,000+ Sales</h3>
+      <p>Popular Theme</p>
+    </div>
+    <div class="feature">
+      <h3>4.87 / 5</h3>
+      <p>Best Rated</p>
+    </div>
+    <div class="feature">
+      <h3>230+ Sites</h3>
+      <p>Pre-built Templates</p>
+    </div>
+    <div class="feature">
+      <h3>1000+ Blocks</h3>
+      <p>Fast Prototyping</p>
+    </div>
+    <div class="feature">
+      <h3>7/7 Support</h3>
+      <p>Power Elite Author</p>
+    </div>
+  </section><a href="index.html" class="back-btn">⬅ Back</a>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Page loaded and animations ready");
+    });
+  </script></body>
+</html>
